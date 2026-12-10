@@ -37,6 +37,7 @@ export function headTags(c: ClinicaConfig): string {
     `<title>${esc(s.title)}</title>`,
     `<meta name="description" content="${esc(s.description)}" />`,
     `<meta name="theme-color" content="${s.themeColor}" />`,
+    `<meta name="robots" content="${s.indexar ? 'index, follow' : 'noindex, nofollow'}" />`,
     `<link rel="canonical" href="${s.url}" />`,
     `<meta property="og:type" content="website" />`,
     `<meta property="og:locale" content="${s.locale}" />`,

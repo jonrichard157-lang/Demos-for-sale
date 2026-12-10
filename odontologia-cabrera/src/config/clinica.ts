@@ -90,10 +90,10 @@ export const clinica: ClinicaConfig = {
       mensagemWhatsApp: 'Olá! Vim pelo site e quero saber sobre Clínica Geral.',
     },
     {
-      id: 'estetica', icone: 'estetica', nome: 'Estética Dental',
+      id: 'estetica', icone: 'estetica', nome: 'Clareamento e Estética',
       descricao: 'Clareamento, facetas e ajustes de forma pensados para realçar o seu sorriso — sem perder a naturalidade.',
       cta: 'Quero saber mais',
-      mensagemWhatsApp: 'Olá! Vim pelo site e quero saber sobre Estética Dental.',
+      mensagemWhatsApp: 'Olá! Vim pelo site e quero saber sobre Clareamento e Estética Dental.',
     },
   ],
 
@@ -252,5 +252,6 @@ export const clinica: ClinicaConfig = {
     ogImage: '/img/og.jpg', // 1200×630 — foto das dentistas com o logo
     locale: 'pt_BR',
     themeColor: '#FAF2F2',
+    indexar: false, // demo: não aparece no Google até a clínica aprovar
   },
 };

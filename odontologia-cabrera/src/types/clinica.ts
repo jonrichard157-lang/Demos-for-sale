@@ -106,6 +106,8 @@ export interface Seo {
   ogImage: string;
   locale: string;
   themeColor: string;
+  /** false = noindex (use em demos antes da venda) */
+  indexar: boolean;
 }
 
 export interface NavItem { rotulo: string; ancora: string }
