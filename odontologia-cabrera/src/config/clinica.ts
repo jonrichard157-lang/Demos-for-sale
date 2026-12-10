@@ -42,7 +42,7 @@ export const clinica: ClinicaConfig = {
       // TEXTO_PROVISORIO — confirmar formação e especializações
       bio: 'Cirurgiã-dentista com olhar atento para o conforto de cada paciente. Conduz os tratamentos com calma, explicando cada etapa antes de começar.',
       foto: {
-        src: '',
+        src: '/img/retrato-loira.webp',
         alt: 'Retrato da Dra. Júlia Cabrera sorrindo no consultório',
         ratio: '4/5',
         placeholder: 'Retrato individual da Dra. Júlia — meio corpo, fundo claro, luz natural (4:5)',
@@ -54,7 +54,7 @@ export const clinica: ClinicaConfig = {
       // TEXTO_PROVISORIO — confirmar formação e especializações
       bio: 'Cirurgiã-dentista dedicada a sorrisos saudáveis e naturais. Acredita que uma boa consulta começa por ouvir, sem pressa e sem julgamentos.',
       foto: {
-        src: '',
+        src: '/img/retrato-ruiva.webp',
         alt: 'Retrato da Dra. Vitória Cabrera sorrindo no consultório',
         ratio: '4/5',
         placeholder: 'Retrato individual da Dra. Vitória — meio corpo, fundo claro, luz natural (4:5)',
