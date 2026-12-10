@@ -35,9 +35,9 @@ export function Hero() {
           <Picture img={h.foto} eager sizes="(min-width: 1024px) 40vw, 90vw" className="relative rounded-t-[999px] rounded-b-[1.75rem]" />
           <div className="absolute -bottom-6 left-1/2 w-[88%] -translate-x-1/2 rounded-2xl bg-creme/95 px-5 py-3.5 shadow-[0_18px_40px_-20px_var(--vinho)] backdrop-blur sm:left-auto sm:right-[-1rem] sm:w-auto sm:translate-x-0">
             <p className="flex items-center gap-1.5 text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-vinho"><Icon name="shield" className="size-4" />{h.seloRotulo}</p>
-            <ul className="mt-1.5 space-y-0.5 text-sm">
+            <ul className="mt-1.5 space-y-0.5 text-[0.8rem] sm:text-sm">
               {clinica.profissionais.map((p) => (
-                <li key={p.registro}><span className="font-semibold">{p.nome}</span> · {p.registro}</li>
+                <li key={p.registro}><span className="font-semibold">{p.nome}</span> · <span className="whitespace-nowrap">{p.registro}</span></li>
               ))}
             </ul>
           </div>

@@ -68,6 +68,8 @@ export const clinica: ClinicaConfig = {
       descricao: 'Aparelhos e alinhadores para corrigir a posição dos dentes, com acompanhamento próximo em cada fase.',
       cta: 'Quero saber mais',
       mensagemWhatsApp: 'Olá! Vim pelo site e quero saber sobre Ortodontia.',
+      // Exemplo de imagem opcional — preencha src com '/img/esp-ortodontia.webp' (4:3)
+      // imagem: { src: '', alt: 'Paciente usando alinhador transparente', ratio: '4/3', placeholder: 'Alinhador ou aparelho em close (4:3)' },
     },
     {
       id: 'proteses', icone: 'protese', nome: 'Próteses e Coroas',
@@ -161,7 +163,7 @@ export const clinica: ClinicaConfig = {
       mensagemWhatsApp: 'Olá! Vim pelo site e gostaria de agendar uma avaliação.',
       seloRotulo: 'Profissionais registradas',
       foto: {
-        src: '',
+        src: '/img/hero-duas.webp',
         alt: 'Dra. Júlia e Dra. Vitória Cabrera juntas no consultório',
         ratio: '4/5',
         placeholder: 'Foto das duas dentistas juntas, sorrindo, no consultório — vertical 4:5, mín. 1200×1500',

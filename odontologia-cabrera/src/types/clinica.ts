@@ -50,6 +50,8 @@ export interface Especialidade {
   descricao: string;
   cta: string;
   mensagemWhatsApp: string;
+  /** Opcional (4:3). Sem imagem, o card mostra só o ícone. */
+  imagem?: Imagem;
 }
 
 export interface Depoimento {
