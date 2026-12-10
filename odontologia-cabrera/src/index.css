@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+
+/* Os valores vêm do config (injetados no :root via vite.config.ts). */
+@theme inline {
+  --color-rosa: var(--rosa);
+  --color-rosa-escuro: var(--rosa-escuro);
+  --color-rosa-pastel: var(--rosa-pastel);
+  --color-creme: var(--creme);
+  --color-vinho: var(--vinho);
+  --color-vinho-escuro: var(--vinho-escuro);
+  --font-serif: var(--font-titulo);
+  --font-sans: var(--font-corpo);
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
+  body {
+    @apply bg-creme font-sans text-vinho-escuro antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+  h1, h2, h3 { @apply font-serif; font-optical-sizing: auto; text-wrap: balance; letter-spacing: -0.01em; }
+  :focus-visible { outline: 3px solid var(--vinho); outline-offset: 3px; border-radius: 6px; }
+  .on-dark :focus-visible, .on-dark:focus-visible { outline-color: var(--rosa-pastel); }
+  ::selection { background: var(--rosa-pastel); color: var(--vinho-escuro); }
+}
+
+/* Entrada por scroll: fade + translate curto */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); transition-delay: var(--d, 0ms); }
+.reveal.is-visible { opacity: 1; transform: none; }
+
+/* Entrada do hero no carregamento (não depende de scroll) */
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise .8s cubic-bezier(.2,.7,.2,1) both; animation-delay: var(--d, 0ms); }
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal, .reveal.is-visible { opacity: 1; transform: none; transition: none; }
+  .rise { animation: none; }
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
